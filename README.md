@@ -17,7 +17,7 @@ Names carry the sprite id from the `.dat`, zero-padded, so they sort the way you
 
 Folders on GitHub cap at 1,000 files, split by id range (`itens/00000-00999/`, `effects/2000-2999/`). `missiles` stays flat at 448.
 
-Outfits carry two frame groups in the `.dat`: one for standing, one for walking. Each outfit is a single file here, with the standing pose as the **first row** and the walk cycle after it — the layout a client without frame-group support actually plays. The extra standing frames are an idle animation that only a 10.57+ client can show, so they are not in the sheet.
+Outfits carry two frame groups in the `.dat`: one for standing, one for walking. Each outfit is a single file here, with the standing pose as the **first row** and the walk cycle after it — the layout a client without frame-group support actually plays. Only the first frame of the standing group is kept, it is row 0. The remaining standing frames are an idle animation that only a 10.57+ client can show, so they are not in the sheet.
 
 The PNGs are bare: `IHDR`, `IDAT`, `IEND` and nothing else.
 
